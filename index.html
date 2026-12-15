@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#101820" />
+  <meta name="description" content="TerraRacer - explore India's cities in 3D." />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <title>TerraRacer</title>
+</head>
+<body>
+  <div id="app">
+    <div id="hud">
+      <div class="brand">TERRA<span>RACER</span></div>
+      <div class="stats"><div><small>SPEED</small><strong id="speed">0</strong><small>KM/H</small></div><div><small>DISTANCE</small><strong id="distance">0.00</strong><small>KM</small></div></div>
+      <div class="city-panel"><label for="city">EXPLORE CITY</label><select id="city">
+        <option value="Jaipur">Jaipur</option><option value="Agra">Agra</option><option value="Delhi">Delhi</option><option value="Udaipur">Udaipur</option><option value="Hyderabad">Hyderabad</option><option value="Amritsar">Amritsar</option>
+      </select><button id="start">START DRIVE</button></div>
+      <div id="landmark">JAIPUR · HAWA MAHAL</div>
+    </div>
+    <div id="controls">
+      <button id="left" aria-label="Steer left">◀</button>
+      <button id="right" aria-label="Steer right">▶</button>
+      <div class="pedals"><button id="brake">BRAKE</button><button id="accelerate">ACCEL</button></div>
+    </div>
+    <div id="hint">Choose a city and tap START DRIVE</div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
